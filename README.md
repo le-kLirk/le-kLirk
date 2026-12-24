@@ -42,8 +42,6 @@ I enjoy building things, learning new technologies, and improving my problem-sol
   </tr>
 </table>
 
-The first three are hackathon team projects. RegTrace is going public soon.
-
 ## 🛠️ Tech Stack
 
 <p>
