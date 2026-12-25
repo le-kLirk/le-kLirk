@@ -31,7 +31,7 @@ I enjoy building things, learning new technologies, and improving my problem-sol
     <td>Python, DeepSeek</td>
   </tr>
   <tr>
-    <td><b>RegTrace</b></td>
+    <td><b><a href="https://github.com/le-kLirk/regtrace">RegTrace</a></b></td>
     <td>Finds the commit that broke a test</td>
     <td>Python, FastAPI, Docker</td>
   </tr>
